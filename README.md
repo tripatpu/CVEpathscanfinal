@@ -38,7 +38,12 @@ go install github.com/ffuf/ffuf/v2@latest
 go install github.com/projectdiscovery/httpx/cmd/httpx@latest
 sudo apt install jq          # Debian/Kali
 ```
-
+```
+-fw 31        # filter by word count
+-fl 1         # filter by line count
+-fc 200       # filter by status code (not useful here, everything is 200)
+-fr 'regex'   # filter by regex in the response body
+```
 ---
 
 ## Part 1 — ffuf Usage
